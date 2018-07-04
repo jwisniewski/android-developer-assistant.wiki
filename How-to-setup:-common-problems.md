@@ -2,6 +2,19 @@ The page is focused on issues related to the setup of the Developer Assistant ap
 
 # When I long press the home button the Developer Assistant is not being invoked
 
+## Device made by: Xiaomi
+Xiaomi devices allow users to override action assigned to the *home button*. The Developer Assistant needs the home button to invoke the default assist app.
+
+### Affects
+Xiaomi Mi devices
+
+### Fix
+1. Open the system **Settings**.
+1. Open the **Additional settings** section.
+1. Go to the **Buttons** section.
+1. Go to the **Home** section.
+1. Set the home button to something like: assist app, voice search, search app, one of such options should make the assist apps work.
+
 ## Device runs on: Android 6.0
 There is a known bug on the Android 6.0.x, the operating system seems to don’t load a custom assist app correctly after the system boot. As an effect, properly configured Developer Assistant won’t show after being invoked by a user by long press on home button.
 
@@ -32,19 +45,6 @@ Lineage OS based on Android 7
 1. Go to the **Buttons** section.
 1. Go to the **Home button** section.
 1. Edit the **Long press** action and set the **Search Assistant**.
-
-## Device made by: Xiaomi
-Xiaomi devices allow users to override action assigned to the *home button*. The Developer Assistant needs the home button to invoke the default assist app.
-
-### Affects
-Xiaomi Mi devices
-
-### Fix
-1. Open the system **Settings**.
-1. Open the **Additional settings** section.
-1. Go to the **Buttons** section.
-1. Go to the **Home** section.
-1. Set the home button to something like: assist app, voice search, search app, one of such options should make the assist apps work.
 
 ## Device runs a custom ROM: Resurrection Remix
 This Android ROM allows users to customize actions invoked by hardware buttons. This can affect the ability to open a default assist app which is required by the Developer Assistant to work.
