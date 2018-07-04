@@ -1,4 +1,4 @@
-The page is focused on issues related to the setup of the Developer Assistant app. Before going into details, please verify that you performed all steps required to configure it correctly: [How to setup](/jwisniewski/android-developer-assistant/wiki/How-to-setup).
+The page is focused on issues related to the setup of the Developer Assistant app. Before going into details, please verify that you performed all the steps required to configure it correctly: [How to setup](/jwisniewski/android-developer-assistant/wiki/How-to-setup).
 
 # When I long press the home button the Developer Assistant is not being invoked
 
