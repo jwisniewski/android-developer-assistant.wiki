@@ -14,5 +14,5 @@ The app should display:
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/3899440/42292309-d64cdb5c-7fd1-11e8-8e3b-e5a87ddfef75.png">
 
-# It does not work!
+# In case of a trouble
 See a dedicated page: [How to start: common problems](/jwisniewski/android-developer-assistant/wiki/How-to-start:-common-problems)
