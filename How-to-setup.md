@@ -15,4 +15,4 @@ The app should display:
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/3899440/42292309-d64cdb5c-7fd1-11e8-8e3b-e5a87ddfef75.png">
 
 # In case of a trouble
-See a dedicated page: [How to setup: common problems](/jwisniewski/android-developer-assistant/wiki/How-to-setup:-common-problems)
+See a dedicated page: [How to setup: common problems](/jwisniewski/android-developer-assistant/wiki/How-to-setup:-common-problems).
