@@ -13,4 +13,4 @@ Simply, I can't. The app depends on powers given to assistant apps. The Android 
 # Long press on the home button doesn't work
 Customizable assistant apps have been introduced in Android 6.0. At the time being it's still quite a new thing. There are manufacturers and developers of custom Android ROMs which didn't adopt the customizable assistants in a way the stock Android handles them. Thus on some devices, a user needs to perform additional steps, on others, it just doesn't work at all.
 
-Please check a dedicated page: [How to start: common problems](/jwisniewski/android-developer-assistant/wiki/How-to-start:-common-problems).
+Please check a dedicated page: [How to setup: common problems](/jwisniewski/android-developer-assistant/wiki/How-to-setup:-common-problems).
